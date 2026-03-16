@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Projects</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:50px 20px;
+color:white;
+background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#fa06ad);
+background-size:400% 400%;
+animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+h1{
+font-size:42px;
+margin-bottom:10px;
+letter-spacing:1px;
+}
+
+p{
+opacity:.8;
+margin-bottom:30px;
+}
+
+/* SKILL BUTTONS */
+
+.skill-wrapper{
+margin-bottom:30px;
+}
+body{
+animation: pageFade 1s ease;
+}
+
+@keyframes pageFade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.skill-btn{
+transition: all 0.4s ease;
+position: relative;
+overflow: hidden;
+}
+
+.skill-btn::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:-100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,0.4),transparent);
+transition:0.6s;
+}
+
+.skill-btn:hover::after{
+left:100%;
+}
+
+.skill-btn:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.skill-btn:hover{
+transform:translateY(-5px) scale(1.05);
+background:linear-gradient(45deg,#00f5ff,#9f00ff);
+box-shadow:0 0 25px #00f5ff;
+}
+
+/* PROJECT CARDS */
+
+.project-container{
+display:none;
+width:100%;
+max-width:1100px;
+margin-top:30px;
+animation:fadeIn 0.6s ease;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:25px;
+text-align:center;
+transition:0.4s;
+box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.project-card:hover{
+transform:translateY(-10px) scale(1.05);
+background:linear-gradient(45deg,#00f5ff,#9f00ff);
+box-shadow:0 0 30px #00f5ff;
+}
+
+.project-card a{
+text-decoration:none;
+color:white;
+font-weight:500;
+font-size:17px;
+display:block;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>My Skills</h1>
+<p>Select a technology to view projects</p>
+
+<div class="skill-wrapper">
+<button class="skill-btn" onclick="show('html')">HTML</button>
+<button class="skill-btn" onclick="show('css')">CSS</button>
+<button class="skill-btn" onclick="show('js')">JavaScript</button>
+</div>
+
+<!-- HTML PROJECTS -->
+<div id="html" class="project-container">
+<div class="project-grid">
+<div class="project-card"><a href="List.html" target="_blank">List</a></div>
+<div class="project-card"><a href="profile.html" target="_blank">My Mini Project</a></div>
+<div class="project-card"><a href="anchor.html" target="_blank">Anchor Tag</a></div>
+<div class="project-card"><a href="Listlinks.html" target="_blank">List of Links & Images</a></div>
+<div class="project-card"><a href="head.html" target="_blank">Resume</a>Headings</div>
+
+<div class="project-card"><a href="." target="_blank">Containers</a></div>
+</div>
+</div>
+
+<!-- CSS PROJECTS-->
+<div id="css" class="project-container">
+<div class="project-grid">
+<div class="project-card"><a href="mart.html" target="_blank">Mart</a></div>
+<div class="project-card"><a href="form.html" target="_blank">Forms</a></div>
+<div class="project-card"><a href="anchor.html" target="_blank">Anchor tags</a></div>
+<div class="project-card"><a href="table.html" target="_blank">TimeTable</a></div>
+<div class="project-card"><a href="portfolio/Akshaya-Portfolio/Menucards" target="_blank">Menu Cards</a></div>
+<div class="project-card"><a href="nav.html" target="_blank">Nav Project</a></div>
+
+</div>
+</div>
+
+<!-- JS PROJECTS -->
+<div id="js" class="project-container">
+<div class="project-grid">
+<div class="project-card"><a href="counter.html" target="_blank">Counter</a></div>
+<div class="project-card"><a href="Login.html" target="_blank">Login Form</a></div>
+<div class="project-card"><a href="age.html" target="_blank">Age Predictor</a></div>
+<div class="project-card"><a href="b.html" target="_blank">Background Change</a></div>
+<div class="project-card"><a href="cal.html" target="_blank">Simple Calculator</a></div>
+<div class="project-card"><a href="Ani.html" target="_blank">Aimation</a></div>
+<div class="project-card"><a href="toss.html" target="_blank">Toss Game</a></div>
+<div class="project-card"><a href="bootstrap.html" target="_blank">Bootstrap</a></div>
+</div>
+</div>
+
+<script>
+
+function show(id){
+document.querySelectorAll(".project-container")
+.forEach(div => div.style.display="none");
+
+document.getElementById(id).style.display="block";
+}
+
+</script>
+
+</body>
+</html>

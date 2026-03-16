@@ -1,0 +1,148 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKSHAYA REDDY'S PORTFOLIO</title>
+    <link rel="stylesheet" href="A.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">AKSHAYA REDDY</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="skill.html">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="PROFILE.JPG.jpeg" class="profile-img" alt="Akshaya Reddy">
+            </div>
+            <h1>GUDUPALLY AKSHAYA REDDY</h1>
+            <p class="subtitle">Computer Science Student | Web Developer | Python & ML Enthusiast</p>
+            <br>
+            <br>
+            <div class="hero-btns">
+                <a href="Akshaya_Reddy_resume.docx" download class="btn primary">Download Resume</a>
+                <a href="#contact" class="btn secondary">Let's Talk</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="glass reveal">
+            <h2>About Me</h2>
+            <p>
+                Passionate Computer Science student at KLH University, skilled in building responsive websites and solving real-world problems through innovative technology. I enjoy exploring the intersection of Web Development and Machine Learning.
+            </p>
+        </div>
+        <br>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Skills Hive</h2>
+        <div class="hive-container">
+            <div class="hexagon"><span>HTML</span></div>
+            <div class="hexagon"><span>CSS</span></div>
+            <div class="hexagon"><span>JavaScript</span></div>
+            <div class="hexagon"><span>Python</span></div>
+            <div class="hexagon"><span>Java</span></div>
+           
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="glass reveal">
+            <h2>Education</h2>
+            <div class="edu-card">
+                <h3>B.Tech in AI & Data Science</h3>
+                <p class="accent-text">KLH UNIVERSITY, AZIZNAGAR</p>
+                <div class="edu-meta">
+                    <span>2025 - 2029</span>
+                    <span class="cgpa">CGPA: 9.45/10</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid">
+            <div class="glass project-card reveal">
+                <img src="image2.png" alt="Disease Detection" class="proj-img">
+                <h3>Early Disease Detection</h3>
+                <p>Machine learning model using Python and Scikit-Learn for diagnostic accuracy.</p>
+                <a href="Problem-Identification-AI-for-Early-Disease-Detection (1).pdf" target="_blank" class="proj-link">View Documentation →</a>
+            </div>
+
+            <div class="glass project-card reveal">
+                <img src="image.png" alt="Spotify Clone" class="proj-img">
+                <h3>Spotify Clone</h3>
+                <p>Responsive music streaming website built using HTML & CSS with modern UI design.</p>
+                <a href="#" target="_blank" class="proj-link">Live Demo →</a>
+            </div>
+
+            <div class="glass project-card reveal">
+                <div class="proj-placeholder">📊</div>
+                <h3>Daily Expense Tracker</h3>
+                <p>Java-based solution for tracking daily expenditures developed during a Hackathon.</p>
+                <a href="Hackathon_Slides.pptx" target="_blank" class="proj-link">View Slides →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards">
+ <div class="info-split">
+            <div class="glass reveal">
+                <h2>Awards</h2>
+                <ul class="list">
+                    <li>🏆 Java Hackathon Finalist</li>
+                    <li>🥇 Merit Scholarship Holder</li>
+                </ul>
+            </div>
+            <div class="glass reveal">
+                <h2>Certifications</h2>
+                <ul class="list">
+                    <li>📜 Python for Data Science</li>
+                    <li>📜 Responsive Web Design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="glass reveal contact-container">
+            <h2>Connect With Me</h2>
+            <div class="social-links">
+                <a href="https://github.com/gudupallyakshayareddy" class="social-btn">GitHub</a>
+                <a href="https://linkedin.com/in/yourusername" class="social-btn">LinkedIn</a>
+                <a href = "https://www.codechef.com/users/akshaya_800_24" class = "education-btn">CODECHEF</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Akshaya Reddy | Designed with Glassmorphism</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => {
+                let windowHeight = window.innerHeight;
+                let revealTop = el.getBoundingClientRect().top;
+                if (revealTop < windowHeight - 100) {
+                    el.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
